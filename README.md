@@ -29,6 +29,8 @@ course results/                что должно получиться, что�
 ├── preproc/
 │   ├── illumina/              результаты модуля 2: ASV, таксономия, итоговая таблица, графики
 │   └── pacbio/                результаты модуля 3: ASV, 18S, таксономия, итоговая таблица, графики
+│       ├── err_pacbio.rds     готовая модель ошибок
+│       └── dd_pacbio.rds      готовый результат шумоподавления
 ├── analysis/                  код и результаты модуля 4: analysis.R и папка finish_vis
 └── vsearch-2.32.0-linux-x86_64/   программа vsearch для Linux
 ```
@@ -36,6 +38,13 @@ course results/                что должно получиться, что�
 Рабочая папка в R для модулей 2 и 3 — `data`, для модуля 4 — `data/analysis`.
 
 Если какой-то шаг у вас не считается, можно взять готовый файл из `course results` и идти дальше.
+
+Модель ошибок и шумоподавление для PacBio у нас на 16 потоках считались 2,5 и 4 часа. Вместо `learnErrors()` и `dada()` из урока 3.2 можно загрузить готовые объекты (путь от рабочей папки `data`):
+
+```r
+err <- readRDS('../course results/preproc/pacbio/err_pacbio.rds')
+dd <- readRDS('../course results/preproc/pacbio/dd_pacbio.rds')
+```
 
 ## Чего здесь нет
 
