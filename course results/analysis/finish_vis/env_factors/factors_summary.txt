@@ -1,0 +1,8 @@
+   Max_depth        Position        T               DO              TDS             ntu          Transparancy       Color      
+ Min.   : 2.00   Min.   : 1   Min.   :16.00   Min.   : 80.60   Min.   :143.1   Min.   : 2.900   Min.   : 75.0   Min.   :20.00  
+ 1st Qu.: 8.70   1st Qu.:18   1st Qu.:18.00   1st Qu.: 90.90   1st Qu.:195.3   1st Qu.: 4.400   1st Qu.:150.0   1st Qu.:26.25  
+ Median :13.40   Median :35   Median :18.60   Median : 95.60   Median :243.0   Median : 5.350   Median :200.0   Median :30.00  
+ Mean   :13.97   Mean   :35   Mean   :18.78   Mean   : 95.41   Mean   :236.7   Mean   : 7.782   Mean   :193.3   Mean   :32.46  
+ 3rd Qu.:17.50   3rd Qu.:52   3rd Qu.:19.40   3rd Qu.: 99.50   3rd Qu.:272.8   3rd Qu.: 9.100   3rd Qu.:235.0   3rd Qu.:35.00  
+ Max.   :32.90   Max.   :69   Max.   :21.20   Max.   :119.80   Max.   :458.2   Max.   :30.400   Max.   :290.0   Max.   :65.00  
+                                                                               NAs    :2        NAs    :12      NAs    :4      

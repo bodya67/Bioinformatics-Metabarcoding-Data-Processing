@@ -1,0 +1,11 @@
+Permutation test for adonis under reduced model
+Permutation: free
+Number of permutations: 999
+
+adonis2(formula = dist_mx ~ mapping_file$TDS + mapping_file$Fraction_size, permutations = 999)
+          Df SumOfSqs      R2      F Pr(>F)    
+Model      2    8.294 0.19861 16.729  0.001 ***
+Residual 135   33.465 0.80139                  
+Total    137   41.759 1.00000                  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
