@@ -1,0 +1,141 @@
+Sample	Site	Fraction_size	River_part	Riverine_vs_Lentic	Max_depth	Position	T	DO	TDS	ntu	Transparancy	Color
+S01_micro	S01	microfraction	upper	flowing	18,5	1	16	89,7	147,6			
+S01_pico	S01	picofraction	upper	flowing	18,5	1	16	89,7	147,6			
+S02_micro	S02	microfraction	upper	flowing	5	2	17,4	107,5	143,3	6,1	155	50
+S02_pico	S02	picofraction	upper	flowing	5	2	17,4	107,5	143,3	6,1	155	50
+S03_micro	S03	microfraction	upper	flowing	7,1	3	17,5	99,5	143,3	8,1		50
+S03_pico	S03	picofraction	upper	flowing	7,1	3	17,5	99,5	143,3	8,1		50
+S04_micro	S04	microfraction	upper	flowing	6,7	4	17,4	86,9	159,5	7,3	145	50
+S04_pico	S04	picofraction	upper	flowing	6,7	4	17,4	86,9	159,5	7,3	145	50
+S05_micro	S05	microfraction	upper	flowing	7,2	5	17,6	91,4	165,6	5,2	185	45
+S05_pico	S05	picofraction	upper	flowing	7,2	5	17,6	91,4	165,6	5,2	185	45
+S06_micro	S06	microfraction	upper	flowing	6,6	6	18,2	99	162,9	6,4	165	45
+S06_pico	S06	picofraction	upper	flowing	6,6	6	18,2	99	162,9	6,4	165	45
+S07_micro	S07	microfraction	upper	flowing	14,2	7	17,8	95	155,4	5	155	45
+S07_pico	S07	picofraction	upper	flowing	14,2	7	17,8	95	155,4	5	155	45
+S08_micro	S08	microfraction	upper	flowing	11,8	8	18,2	99,8	164,6	5,5	160	45
+S08_pico	S08	picofraction	upper	flowing	11,8	8	18,2	99,8	164,6	5,5	160	45
+S09_micro	S09	microfraction	upper	flowing	15,2	9	17,7	93,4	164,5	6,6		40
+S09_pico	S09	picofraction	upper	flowing	15,2	9	17,7	93,4	164,5	6,6		40
+S10_micro	S10	microfraction	upper	reach	11,9	10	18,3	94,6	143,1	10,3	110	65
+S10_pico	S10	picofraction	upper	reach	11,9	10	18,3	94,6	143,1	10,3	110	65
+S11_micro	S11	microfraction	upper	reach	18,2	11	17,5	87	159,3	7,2	170	45
+S11_pico	S11	picofraction	upper	reach	18,2	11	17,5	87	159,3	7,2	170	45
+S12_micro	S12	microfraction	upper	reach	19,7	12	16,8	88,5	151,7	5,5	175	45
+S12_pico	S12	picofraction	upper	reach	19,7	12	16,8	88,5	151,7	5,5	175	45
+S13_micro	S13	microfraction	upper	flowing	5	13	18,5	106,4	162,6	5,8	180	40
+S13_pico	S13	picofraction	upper	flowing	5	13	18,5	106,4	162,6	5,8	180	40
+S14_micro	S14	microfraction	middle	flowing	10,6	14	19,4	116,3	208	10,9	100	30
+S14_pico	S14	picofraction	middle	flowing	10,6	14	19,4	116,3	208	10,9	100	30
+S15_micro	S15	microfraction	middle	flowing	14,1	15	20,1	119,8	210,8	11,9		
+S15_pico	S15	picofraction	middle	flowing	14,1	15	20,1	119,8	210,8	11,9		
+S16_micro	S16	microfraction	middle	flowing	9,7	16	19,9	81,6	257,9	10,4	130	35
+S16_pico	S16	picofraction	middle	flowing	9,7	16	19,9	81,6	257,9	10,4	130	35
+S17_micro	S17	microfraction	middle	flowing	2	17	20,8	88	458,2	12	90	20
+S17_pico	S17	picofraction	middle	flowing	2	17	20,8	88	458,2	12	90	20
+S18_micro	S18	microfraction	middle	flowing	8,1	18	19	81,9	235,6	9	125	35
+S18_pico	S18	picofraction	middle	flowing	8,1	18	19	81,9	235,6	9	125	35
+S19_micro	S19	microfraction	middle	flowing	10,1	19	19,1	81,5	243	9,4	150	20
+S19_pico	S19	picofraction	middle	flowing	10,1	19	19,1	81,5	243	9,4	150	20
+S20_micro	S20	microfraction	middle	reach	17,4	20	19,4	96,2	229,6	4,1	200	30
+S20_pico	S20	picofraction	middle	reach	17,4	20	19,4	96,2	229,6	4,1	200	30
+S21_micro	S21	microfraction	middle	reach	26,5	21	19	96,4	229,2	3,5	215	30
+S21_pico	S21	picofraction	middle	reach	26,5	21	19	96,4	229,2	3,5	215	30
+S22_micro	S22	microfraction	middle	reach	8	22	19,3	95	239,8	4,4	215	35
+S22_pico	S22	picofraction	middle	reach	8	22	19,3	95	239,8	4,4	215	35
+S23_micro	S23	microfraction	middle	flowing	8,7	23	18,8	107,6	220,5	5	210	30
+S23_pico	S23	picofraction	middle	flowing	8,7	23	18,8	107,6	220,5	5	210	30
+S24_micro	S24	microfraction	middle	flowing	16,4	24	18,8	105,7	213,9	2,9	240	30
+S24_pico	S24	picofraction	middle	flowing	16,4	24	18,8	105,7	213,9	2,9	240	30
+S25_micro	S25	microfraction	middle	flowing	14	25	18,8	96,1	234,4	4,2	230	30
+S25_pico	S25	picofraction	middle	flowing	14	25	18,8	96,1	234,4	4,2	230	30
+S26_micro	S26	microfraction	middle	flowing	16,3	26	18,6	90,9	249,5	4,3	195	35
+S26_pico	S26	picofraction	middle	flowing	16,3	26	18,6	90,9	249,5	4,3	195	35
+S27_micro	S27	microfraction	middle	flowing	13,4	27	19	97,8	231,9	3,1	215	30
+S27_pico	S27	picofraction	middle	flowing	13,4	27	19	97,8	231,9	3,1	215	30
+S28_micro	S28	microfraction	middle	reach	16,9	28	18,6	95,8	228,9	4,9	200	35
+S28_pico	S28	picofraction	middle	reach	16,9	28	18,6	95,8	228,9	4,9	200	35
+S29_micro	S29	microfraction	middle	reach	12,5	29	18,2	95,8	184,7	9,7	150	40
+S29_pico	S29	picofraction	middle	reach	12,5	29	18,2	95,8	184,7	9,7	150	40
+S30_micro	S30	microfraction	middle	reach	13,1	30	18,8	95,8	205,5	16	110	40
+S30_pico	S30	picofraction	middle	reach	13,1	30	18,8	95,8	205,5	16	110	40
+S31_micro	S31	microfraction	lower	reach	32,9	31	18,9	99,7	187,9	6,5	150	35
+S31_pico	S31	picofraction	lower	reach	32,9	31	18,9	99,7	187,9	6,5	150	35
+S32_micro	S32	microfraction	middle	reach	16,6	32	18,5	97,1	190,2	11,4		40
+S32_pico	S32	picofraction	middle	reach	16,6	32	18,5	97,1	190,2	11,4		40
+S33_micro	S33	microfraction	lower	reach	25,4	33	18,7	93,6	189,3	5,3	185	35
+S33_pico	S33	picofraction	lower	reach	25,4	33	18,7	93,6	189,3	5,3	185	35
+S34_micro	S34	microfraction	lower	reach	11,2	34	18,3	105,9	195,3	5,1	185	35
+S34_pico	S34	picofraction	lower	reach	11,2	34	18,3	105,9	195,3	5,1	185	35
+S35_micro	S35	microfraction	lower	reach	15,4	35	18	103,8	223	6,7	165	35
+S35_pico	S35	picofraction	lower	reach	15,4	35	18	103,8	223	6,7	165	35
+S36_micro	S36	microfraction	lower	reach	16,3	36	17,1	96,9	226,8	5,5	205	30
+S36_pico	S36	picofraction	lower	reach	16,3	36	17,1	96,9	226,8	5,5	205	30
+S37_micro	S37	microfraction	lower	reach	27,7	37	18	93,2	235,1	13,5		35
+S37_pico	S37	picofraction	lower	reach	27,7	37	18	93,2	235,1	13,5		35
+S38_micro	S38	microfraction	lower	reach	17,3	38	18,5	93,3	241,2	6,6	180	30
+S38_pico	S38	picofraction	lower	reach	17,3	38	18,5	93,3	241,2	6,6	180	30
+S39_micro	S39	microfraction	lower	reach	25,5	39	18,3	94,9	247,8	4,9	210	30
+S39_pico	S39	picofraction	lower	reach	25,5	39	18,3	94,9	247,8	4,9	210	30
+S40_micro	S40	microfraction	lower	reach	7,9	40	17,8	96,7	258,9	3,1	290	30
+S40_pico	S40	picofraction	lower	reach	7,9	40	17,8	96,7	258,9	3,1	290	30
+S41_micro	S41	microfraction	lower	flowing	15,9	41	17,9	91,1	261,6	4,4	275	25
+S41_pico	S41	picofraction	lower	flowing	15,9	41	17,9	91,1	261,6	4,4	275	25
+S42_micro	S42	microfraction	lower	flowing	15,8	42	18,3	89,7	244,4	3,5	285	20
+S42_pico	S42	picofraction	lower	flowing	15,8	42	18,3	89,7	244,4	3,5	285	20
+S43_micro	S43	microfraction	lower	flowing	9,9	43	18,1	94	253,9	5,3	225	30
+S43_pico	S43	picofraction	lower	flowing	9,9	43	18,1	94	253,9	5,3	225	30
+S44_micro	S44	microfraction	lower	reach	22,2	44	18	96,6	249,6	4,1	290	25
+S44_pico	S44	picofraction	lower	reach	22,2	44	18	96,6	249,6	4,1	290	25
+S45_micro	S45	microfraction	lower	reach	19	45	16,9	95,6	272,8	3,9	275	30
+S45_pico	S45	picofraction	lower	reach	19	45	16,9	95,6	272,8	3,9	275	30
+S46_micro	S46	microfraction	lower	reach	19,3	46	17	97,8	262,6	4,5	270	30
+S46_pico	S46	picofraction	lower	reach	19,3	46	17	97,8	262,6	4,5	270	30
+S47_micro	S47	microfraction	lower	reach	20,6	47	17,6	101,4	275,9	6,5	245	25
+S47_pico	S47	picofraction	lower	reach	20,6	47	17,6	101,4	275,9	6,5	245	25
+S48_micro	S48	microfraction	lower	reach	10,3	48	18,1	99,5	266,6	4	235	30
+S48_pico	S48	picofraction	lower	reach	10,3	48	18,1	99,5	266,6	4	235	30
+S49_micro	S49	microfraction	lower	reach	18,5	49	18,2	93,1	266,1	4,8	250	25
+S49_pico	S49	picofraction	lower	reach	18,5	49	18,2	93,1	266,1	4,8	250	25
+S50_micro	S50	microfraction	lower	flowing	11,2	50	18,1	99,2	293,8	3,6	280	30
+S50_pico	S50	picofraction	lower	flowing	11,2	50	18,1	99,2	293,8	3,6	280	30
+S51_micro	S51	microfraction	lower	flowing	16,2	51	17,8	96,3	276,9	4,7	235	30
+S51_pico	S51	picofraction	lower	flowing	16,2	51	17,8	96,3	276,9	4,7	235	30
+S52_micro	S52	microfraction	lower	reach	5,9	52	18,3	105,3	283,1	5,1	230	25
+S52_pico	S52	picofraction	lower	reach	5,9	52	18,3	105,3	283,1	5,1	230	25
+S53_micro	S53	microfraction	lower	reach	15,5	53	18,7	90,9	279,1	4,8	250	30
+S53_pico	S53	picofraction	lower	reach	15,5	53	18,7	90,9	279,1	4,8	250	30
+S54_micro	S54	microfraction	lower	reach	17,5	54	18,8	95,1	281,4	4,7	235	30
+S54_pico	S54	picofraction	lower	reach	17,5	54	18,8	95,1	281,4	4,7	235	30
+S55_micro	S55	microfraction	lower	reach	8,8	55	18,9	100,8	271,9	5,3	265	25
+S55_pico	S55	picofraction	lower	reach	8,8	55	18,9	100,8	271,9	5,3	265	25
+S56_micro	S56	microfraction	lower	reach	23,4	56	19	100,8	299,5	5,3	210	30
+S56_pico	S56	picofraction	lower	reach	23,4	56	19	100,8	299,5	5,3	210	30
+S57_micro	S57	microfraction	lower	reach	27,4	57	20	100,4	271,5	4,1	230	30
+S57_pico	S57	picofraction	lower	reach	27,4	57	20	100,4	271,5	4,1	230	30
+S58_micro	S58	microfraction	lower	reach	26,9	58	20,3	98,8	290,7	4,1	230	30
+S58_pico	S58	picofraction	lower	reach	26,9	58	20,3	98,8	290,7	4,1	230	30
+S59_micro	S59	microfraction	lower	reach	11	59	20,6	103,1	264	5,6	250	25
+S59_pico	S59	picofraction	lower	reach	11	59	20,6	103,1	264	5,6	250	25
+S60_micro	S60	microfraction	lower	reach	27	60	20,3	94,1	270	4,3	275	20
+S60_pico	S60	picofraction	lower	reach	27	60	20,3	94,1	270	4,3	275	20
+S61_micro	S61	microfraction	lower	reach	11,3	61	20,5	91,8	290,6	3,9	255	20
+S61_pico	S61	picofraction	lower	reach	11,3	61	20,5	91,8	290,6	3,9	255	20
+S62_micro	S62	microfraction	lower	reach	9,2	62	20,6	85,5	278,6	5,4	235	30
+S62_pico	S62	picofraction	lower	reach	9,2	62	20,6	85,5	278,6	5,4	235	30
+S63_micro	S63	microfraction	lower	reach	3,9	63	21,1	80,6	295,6	11,2	125	25
+S63_pico	S63	picofraction	lower	reach	3,9	63	21,1	80,6	295,6	11,2	125	25
+S64_micro	S64	microfraction	lower	reach	5,7	64	21,2	89,5	287,7	15,7	110	20
+S64_pico	S64	picofraction	lower	reach	5,7	64	21,2	89,5	287,7	15,7	110	20
+S65_micro	S65	microfraction	lower	reach	7	65	21	88,6	312,7	21,4	105	30
+S65_pico	S65	picofraction	lower	reach	7	65	21	88,6	312,7	21,4	105	30
+S66_micro	S66	microfraction	lower	reach	6,6	66	20,6	87,7	263,5	30,1	90	25
+S66_pico	S66	picofraction	lower	reach	6,6	66	20,6	87,7	263,5	30,1	90	25
+S67_micro	S67	microfraction	lower	reach	8,7	67	20,9	93,6	291,7	28,7	110	20
+S67_pico	S67	picofraction	lower	reach	8,7	67	20,9	93,6	291,7	28,7	110	20
+S68_micro	S68	microfraction	lower	reach	2	68	21,1	82,7	276,2	16,5	85	30
+S68_pico	S68	picofraction	lower	reach	2	68	21,1	82,7	276,2	16,5	85	30
+S69_micro	S69	microfraction	lower	reach	5,9	69	21	83,9	297,6	30,4	75	25
+S69_pico	S69	picofraction	lower	reach	5,9	69	21	83,9	297,6	30,4	75	25
+NC	control	minus	control	control								
+PC	control	plus	control	control								
